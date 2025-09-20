@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application 05</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="title_activity_nvo_jugador">NvoJugador</string>
+    <string name="title_activity_main3">MainActivity3</string>
+    <string name="title_activity_nuevo_jugador">NuevoJugadorActivity</string>
+</resources>
